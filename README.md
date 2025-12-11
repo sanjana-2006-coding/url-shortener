@@ -64,21 +64,24 @@ Vanilla JavaScript (no frameworks)
 url-shortener/
 │
 ├── public/
-│   ├── index.html      → Frontend UI
-│   ├── style.css       → Modern UI design
-│   └── app.js          → Frontend JS (API calls)
+│   ├── index.html          → Frontend UI
+│   ├── style.css           → Modern UI design
+│   └── app.js              → Frontend JS (API calls)
 │
 ├── src/
-│   ├── index.js        → Express server
-│   ├── config/db.js    → MongoDB connection
-│   ├── models/Url.js   → Schema for short URLs
+│   ├── index.js            → Express server
+│   ├── config/
+│   │   └── db.js           → MongoDB connection
+│   ├── models/
+│   │   └── Url.js          → Schema for short URLs
 │   ├── utils/
-│   │   └── generator.js → Random ID generator
+│   │   └── generator.js    → Random ID generator
 │   └── routes/
-│       ├── url.js      → Shorten & redirect routes
-│       └── health.js   → Status check route
+│       ├── url.js          → Shorten & redirect routes
+│       └── health.js       → Status check route
 │
-├── .env                → Environment variables
+├── .env                    → Environment variables
 ├── .gitignore
 ├── package.json
 └── README.md
+
